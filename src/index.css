@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@font-face {
+    font-family: aeonik;
+    src: url(./assets/fonts/AeonikTRIAL-Light.otf);
+    font-weight: 100;
+}
+@font-face {
+    font-family: aeonik;
+    src: url(./assets/fonts/AeonikTRIAL-Regular.otf);
+    font-weight: 400;
+}
+*{
+    font-family: aeonik;
+}
+.hero {
+    background-image: url(../public/hero.jpg);
+}
+.Page2-center{
+    background-image: url(../public/download.jpg);
+}
+.right1{
+    background-image: url(../public/pg3img1.jpg);
+}
+.right2{
+    background-image: url(../public/ball.jpg);
+}
